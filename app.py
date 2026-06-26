@@ -29,8 +29,8 @@ if st.button("Fetch Weather Data"):                                             
         country = data["sys"]["country"]
         st.subheader(f"Weather data for {name},{country}")
         
-        col1, col2, col3, col4 , col5 = st.columns(5)
-        
+        col1, col2, col3, col4 , col5 = st.columns(5)                                                    # create columns instead of lines
+                
         col1.metric("Temperature : ",f"🌡️{data['main']['temp']}°C")
         col2.metric("Feels_Like : ", f"{data['main']['feels_like']}")
         col3.metric("Humidity ; ", f"💦{data['main']['humidity']}%")
@@ -41,5 +41,3 @@ if st.button("Fetch Weather Data"):                                             
     
     else:
         st.error("Invalid city Name")
-        
-        
